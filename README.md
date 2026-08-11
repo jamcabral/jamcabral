@@ -4,7 +4,7 @@
 
 Engenheiro de Computação e mestrando em **Engenharia de Computação pela Universidade de Pernambuco (PPGEC/UPE)**, pesquisando **segurança em Large Language Models (LLMs)**, com foco em **Prompt Injection**.
 
-Minha atuação está na interseção entre **Engenharia de Software, Dados e Inteligência Artificial**, com interesse especial na construção de sistemas escaláveis, confiáveis e seguros.
+Minha atuação está na interseção entre **Engenharia de Dados e Inteligência Artificial, aplicadas em areas (Saúde, Direito e CiberSegurança)**, com interesse especial na construção de sistemas escaláveis, confiáveis e seguros.
 
 ### Atualmente
 
