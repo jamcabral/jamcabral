@@ -25,32 +25,32 @@ Mais de 10 anos em TI e dados na saúde e quase 3 no setor jurídico, com plataf
 ### Dados
 
 <table>
-<tr><th width="192">Função</th><th colspan="2">Tecnologias</th></tr>
-<tr><td nowrap><b>Linguagens</b></td><td width="279"><img src="assets/icons/python.svg" width="26" align="absmiddle" alt=""> Python</td><td width="279"><img src="assets/icons/sql.svg" width="26" align="absmiddle" alt=""> SQL</td></tr>
-<tr><td nowrap><b>Ingestão</b></td><td width="279"><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> AWS Glue</td><td width="279"><img src="assets/icons/datafactory.svg" width="26" align="absmiddle" alt=""> Azure Data Factory</td></tr>
-<tr><td nowrap><b>Transformação</b></td><td width="279"><img src="assets/icons/spark.svg" width="26" align="absmiddle" alt=""> PySpark</td><td width="279"><img src="assets/icons/dbt.svg" width="26" align="absmiddle" alt=""> dbt</td></tr>
+<tr><th width="220">Função</th><th colspan="2">Tecnologias</th></tr>
+<tr><td nowrap><b>Linguagens</b></td><td width="306"><img src="assets/icons/python.svg" width="26" align="absmiddle" alt=""> Python</td><td width="306"><img src="assets/icons/sql.svg" width="26" align="absmiddle" alt=""> SQL</td></tr>
+<tr><td nowrap><b>Ingestão</b></td><td width="306"><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> AWS Glue</td><td width="306"><img src="assets/icons/datafactory.svg" width="26" align="absmiddle" alt=""> Azure Data Factory</td></tr>
+<tr><td nowrap><b>Transformação</b></td><td width="306"><img src="assets/icons/spark.svg" width="26" align="absmiddle" alt=""> PySpark</td><td width="306"><img src="assets/icons/dbt.svg" width="26" align="absmiddle" alt=""> dbt</td></tr>
 <tr><td nowrap><b>Orquestração</b></td><td colspan="2"><img src="assets/icons/airflow.svg" width="26" align="absmiddle" alt=""> Airflow</td></tr>
 <tr><td nowrap><b>Banco de dados</b></td><td colspan="2"><img src="assets/icons/postgresql.svg" width="26" align="absmiddle" alt=""> PostgreSQL</td></tr>
-<tr><td nowrap><b>Visualização e BI</b></td><td width="279"><img src="assets/icons/powerbi.svg" width="26" align="absmiddle" alt=""> Power BI</td><td width="279"><img src="assets/icons/qlik.svg" width="26" align="absmiddle" alt=""> Qlik Sense</td></tr>
+<tr><td nowrap><b>Visualização e BI</b></td><td width="306"><img src="assets/icons/powerbi.svg" width="26" align="absmiddle" alt=""> Power BI</td><td width="306"><img src="assets/icons/qlik.svg" width="26" align="absmiddle" alt=""> Qlik Sense</td></tr>
 <tr><td nowrap><b>Contêineres</b></td><td colspan="2"><img src="assets/icons/docker.svg" width="26" align="absmiddle" alt=""> Docker</td></tr>
 </table>
 
 ### IA e LLMs
 
 <table>
-<tr><th width="192">Função</th><th colspan="2">Tecnologias</th></tr>
+<tr><th width="220">Função</th><th colspan="2">Tecnologias</th></tr>
 <tr><td nowrap><b>Aplicações com LLM</b></td><td colspan="2"><img src="assets/icons/langchain.svg" width="26" align="absmiddle" alt=""> LangChain</td></tr>
 <tr><td nowrap><b>Orquestração de agentes</b></td><td colspan="2"><img src="assets/icons/langgraph.svg" width="26" align="absmiddle" alt=""> LangGraph</td></tr>
 <tr><td nowrap><b>Integração</b></td><td colspan="2"><img src="assets/icons/mcp.svg" width="26" align="absmiddle" alt=""> MCP</td></tr>
 <tr><td nowrap><b>Busca vetorial</b></td><td colspan="2"><img src="assets/icons/pgvector.svg" width="26" align="absmiddle" alt=""> pgvector</td></tr>
 <tr><td nowrap><b>Modelos locais</b></td><td colspan="2"><img src="assets/icons/ollama.svg" width="26" align="absmiddle" alt=""> Ollama</td></tr>
-<tr><td nowrap><b>Machine Learning</b></td><td width="279"><img src="assets/icons/sklearn.svg" width="26" align="absmiddle" alt=""> scikit-learn</td><td width="279"><img src="assets/icons/pytorch.svg" width="26" align="absmiddle" alt=""> PyTorch</td></tr>
+<tr><td nowrap><b>Machine Learning</b></td><td width="306"><img src="assets/icons/sklearn.svg" width="26" align="absmiddle" alt=""> scikit-learn</td><td width="306"><img src="assets/icons/pytorch.svg" width="26" align="absmiddle" alt=""> PyTorch</td></tr>
 </table>
 
 ### Nuvem
 
 <table>
-<tr><th width="192">Função</th><th width="122"><img src="assets/icons/aws.svg" width="26" align="absmiddle" alt=""> AWS</th><th width="245"><img src="assets/icons/oci.svg" width="26" align="absmiddle" alt=""> Oracle Cloud</th><th width="164"><img src="assets/icons/azure.svg" width="26" align="absmiddle" alt=""> Azure</th></tr>
+<tr><th width="220">Função</th><th width="149"><img src="assets/icons/aws.svg" width="26" align="absmiddle" alt=""> AWS</th><th width="272"><img src="assets/icons/oci.svg" width="26" align="absmiddle" alt=""> Oracle Cloud</th><th width="191"><img src="assets/icons/azure.svg" width="26" align="absmiddle" alt=""> Azure</th></tr>
 <tr><td nowrap><b>Armazenamento</b></td><td nowrap><img src="assets/icons/s3.svg" width="26" align="absmiddle" alt=""> S3</td><td nowrap><img src="assets/icons/oci-storage.svg" width="26" align="absmiddle" alt=""> Object Storage</td><td nowrap><img src="assets/icons/azure-datalake.svg" width="26" align="absmiddle" alt=""> Data Lake Storage</td></tr>
 <tr><td nowrap><b>Ingestão e integração</b></td><td nowrap><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> Glue</td><td nowrap><img src="assets/icons/oci-integration.svg" width="26" align="absmiddle" alt=""> Data Integration</td><td nowrap><img src="assets/icons/datafactory.svg" width="26" align="absmiddle" alt=""> Data Factory</td></tr>
 <tr><td nowrap><b>Processamento Spark</b></td><td nowrap><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> Glue</td><td nowrap><img src="assets/icons/oci-dataflow.svg" width="26" align="absmiddle" alt=""> Data Flow</td><td nowrap>–</td></tr>
