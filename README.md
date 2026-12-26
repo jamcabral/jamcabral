@@ -2,9 +2,15 @@
 
 **Arquiteto e Engenheiro de Dados Sênior | Inteligência Artificial | Segurança de LLMs**
 
-Mais de 10 anos em TI e dados na saúde e quase 3 no setor jurídico, com plataformas em produção na AWS, Oracle Cloud e Azure. Mestrando na UPE, com pesquisa em segurança de LLMs.
+Mais de 10 anos em TI e dados na saúde e quase 3 no setor jurídico, com plataformas em produção na AWS, Oracle Cloud e Azure.
 
 **[Portfólio completo](https://jamcabral.github.io/)** | **[LinkedIn](https://www.linkedin.com/in/jammesson-cabral/)**
+
+## IA e Segurança de LLMs
+
+- **Pesquisa em Prompt Injection:** no mestrado na UPE, investigo como instruções maliciosas desviam aplicações com LLMs, RAG e agentes, e quais defesas funcionam na prática.
+- **IA aplicada:** [RADAR](https://github.com/jamcabral/radaria), RAG de código aberto feito em dupla na CESAR School. Cita a fonte de cada resposta, recusa o que os documentos não cobrem e funciona com OpenAI, Anthropic, Google ou modelos locais.
+- **Credenciais em IA:** Agentic AI (Oracle e AWS), OCI AI Foundations e Oracle AI Database.
 
 ## Projetos de destaque
 
@@ -13,34 +19,50 @@ Mais de 10 anos em TI e dados na saúde e quase 3 no setor jurídico, com plataf
 | **Plataforma de dados na Oracle Cloud**<br>Vision One | Criada do zero para uma rede com mais de 60 hospitais e clínicas de olhos, com cerca de 1.500 tasks em produção |
 | **Lakehouse na AWS**<br>Urbano Vitalino Advogados | Projetado e implementado para reunir dados jurídicos, financeiros e comerciais nos dashboards executivos |
 | **[Sepse nas UPAs](https://htri.org.br/projeto-sepse-nas-upas-leva-profissionais-da-upa-curado-a-encontro-em-sao-paulo/)**<br>UPA Curado, projeto do Hospital Sírio-Libanês | Alerta em tempo real às equipes para iniciar o antibiótico na primeira hora; convite para a mesa-redonda do encontro do projeto |
-| **[RADAR](https://github.com/jamcabral/radaria)**<br>Código aberto, em dupla, CESAR School | Assistente de IA (RAG) que responde com arquivo, página e trecho de origem, ou se recusa a responder |
 
 ## Tecnologias
 
-<p>
-<img src="assets/icons/aws.svg" width="64" alt="AWS">
-<img src="assets/icons/oci.svg" width="64" alt="Oracle Cloud">
-<img src="assets/icons/azure.svg" width="64" alt="Azure">
-<img src="assets/icons/python.svg" width="64" alt="Python">
-<img src="assets/icons/spark.svg" width="64" alt="PySpark">
-<img src="assets/icons/airflow.svg" width="64" alt="Airflow">
-<img src="assets/icons/dbt.svg" width="64" alt="dbt">
-<img src="assets/icons/glue.svg" width="64" alt="AWS Glue">
-<br>
-<img src="assets/icons/redshift.svg" width="64" alt="Redshift">
-<img src="assets/icons/postgresql.svg" width="64" alt="PostgreSQL">
-<img src="assets/icons/powerbi.svg" width="64" alt="Power BI">
-<img src="assets/icons/qlik.svg" width="64" alt="Qlik Sense">
-<img src="assets/icons/langchain.svg" width="64" alt="LangChain">
-<img src="assets/icons/langgraph.svg" width="64" alt="LangGraph">
-<img src="assets/icons/ollama.svg" width="64" alt="Ollama">
-<img src="assets/icons/docker.svg" width="64" alt="Docker">
-</p>
+### Dados
+
+<table>
+<tr><th width="192">Função</th><th colspan="2">Tecnologias</th></tr>
+<tr><td nowrap><b>Linguagens</b></td><td width="279"><img src="assets/icons/python.svg" width="26" align="absmiddle" alt=""> Python</td><td width="279"><img src="assets/icons/sql.svg" width="26" align="absmiddle" alt=""> SQL</td></tr>
+<tr><td nowrap><b>Ingestão</b></td><td width="279"><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> AWS Glue</td><td width="279"><img src="assets/icons/datafactory.svg" width="26" align="absmiddle" alt=""> Azure Data Factory</td></tr>
+<tr><td nowrap><b>Transformação</b></td><td width="279"><img src="assets/icons/spark.svg" width="26" align="absmiddle" alt=""> PySpark</td><td width="279"><img src="assets/icons/dbt.svg" width="26" align="absmiddle" alt=""> dbt</td></tr>
+<tr><td nowrap><b>Orquestração</b></td><td colspan="2"><img src="assets/icons/airflow.svg" width="26" align="absmiddle" alt=""> Airflow</td></tr>
+<tr><td nowrap><b>Banco de dados</b></td><td colspan="2"><img src="assets/icons/postgresql.svg" width="26" align="absmiddle" alt=""> PostgreSQL</td></tr>
+<tr><td nowrap><b>Visualização e BI</b></td><td width="279"><img src="assets/icons/powerbi.svg" width="26" align="absmiddle" alt=""> Power BI</td><td width="279"><img src="assets/icons/qlik.svg" width="26" align="absmiddle" alt=""> Qlik Sense</td></tr>
+<tr><td nowrap><b>Contêineres</b></td><td colspan="2"><img src="assets/icons/docker.svg" width="26" align="absmiddle" alt=""> Docker</td></tr>
+</table>
+
+### IA e LLMs
+
+<table>
+<tr><th width="192">Função</th><th colspan="2">Tecnologias</th></tr>
+<tr><td nowrap><b>Aplicações com LLM</b></td><td colspan="2"><img src="assets/icons/langchain.svg" width="26" align="absmiddle" alt=""> LangChain</td></tr>
+<tr><td nowrap><b>Orquestração de agentes</b></td><td colspan="2"><img src="assets/icons/langgraph.svg" width="26" align="absmiddle" alt=""> LangGraph</td></tr>
+<tr><td nowrap><b>Integração</b></td><td colspan="2"><img src="assets/icons/mcp.svg" width="26" align="absmiddle" alt=""> MCP</td></tr>
+<tr><td nowrap><b>Busca vetorial</b></td><td colspan="2"><img src="assets/icons/pgvector.svg" width="26" align="absmiddle" alt=""> pgvector</td></tr>
+<tr><td nowrap><b>Modelos locais</b></td><td colspan="2"><img src="assets/icons/ollama.svg" width="26" align="absmiddle" alt=""> Ollama</td></tr>
+<tr><td nowrap><b>Machine Learning</b></td><td width="279"><img src="assets/icons/sklearn.svg" width="26" align="absmiddle" alt=""> scikit-learn</td><td width="279"><img src="assets/icons/pytorch.svg" width="26" align="absmiddle" alt=""> PyTorch</td></tr>
+</table>
+
+### Nuvem
+
+<table>
+<tr><th width="192">Função</th><th width="122"><img src="assets/icons/aws.svg" width="26" align="absmiddle" alt=""> AWS</th><th width="245"><img src="assets/icons/oci.svg" width="26" align="absmiddle" alt=""> Oracle Cloud</th><th width="164"><img src="assets/icons/azure.svg" width="26" align="absmiddle" alt=""> Azure</th></tr>
+<tr><td nowrap><b>Armazenamento</b></td><td nowrap><img src="assets/icons/s3.svg" width="26" align="absmiddle" alt=""> S3</td><td nowrap><img src="assets/icons/oci-storage.svg" width="26" align="absmiddle" alt=""> Object Storage</td><td nowrap><img src="assets/icons/azure-datalake.svg" width="26" align="absmiddle" alt=""> Data Lake Storage</td></tr>
+<tr><td nowrap><b>Ingestão e integração</b></td><td nowrap><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> Glue</td><td nowrap><img src="assets/icons/oci-integration.svg" width="26" align="absmiddle" alt=""> Data Integration</td><td nowrap><img src="assets/icons/datafactory.svg" width="26" align="absmiddle" alt=""> Data Factory</td></tr>
+<tr><td nowrap><b>Processamento Spark</b></td><td nowrap><img src="assets/icons/glue.svg" width="26" align="absmiddle" alt=""> Glue</td><td nowrap><img src="assets/icons/oci-dataflow.svg" width="26" align="absmiddle" alt=""> Data Flow</td><td nowrap>–</td></tr>
+<tr><td nowrap><b>Data warehouse</b></td><td nowrap><img src="assets/icons/redshift.svg" width="26" align="absmiddle" alt=""> Redshift</td><td nowrap><img src="assets/icons/oci-adw.svg" width="26" align="absmiddle" alt=""> Autonomous Data Warehouse</td><td nowrap><img src="assets/icons/azure-sql.svg" width="26" align="absmiddle" alt=""> Azure SQL</td></tr>
+<tr><td nowrap><b>Consulta ao data lake</b></td><td nowrap><img src="assets/icons/athena.svg" width="26" align="absmiddle" alt=""> Athena</td><td nowrap>–</td><td nowrap>–</td></tr>
+<tr><td nowrap><b>Serverless e APIs</b></td><td nowrap><img src="assets/icons/lambda.svg" width="26" align="absmiddle" alt=""> Lambda<br><img src="assets/icons/apigateway.svg" width="26" align="absmiddle" alt=""> API Gateway</td><td nowrap><img src="assets/icons/oci-functions.svg" width="26" align="absmiddle" alt=""> Functions</td><td nowrap>–</td></tr>
+</table>
 
 ## Formação e docência
 
 <table>
-<tr><td nowrap><b>Mestrado</b> <i>(em andamento)</i></td><td>Engenharia de Computação, <b>UPE</b> · pesquisa em Prompt Injection e segurança de LLMs</td></tr>
+<tr><td nowrap><b>Mestrado</b> <i>(em andamento)</i></td><td>Engenharia de Computação, <b>UPE</b> · segurança de LLMs</td></tr>
 <tr><td nowrap><b>MBA</b> <i>(em andamento)</i></td><td>Cibersegurança, <b>USP/Esalq</b></td></tr>
 <tr><td nowrap><b>Pós-graduações</b></td><td>Engenharia e Análise de Dados, <b>CESAR School</b><br>Direito Digital, <b>CESAR School</b><br>Ciência de Dados e Big Data, <b>PUC Minas</b></td></tr>
 <tr><td nowrap><b>Graduação</b></td><td>Engenharia de Computação, <b>UNINASSAU</b></td></tr>
